@@ -217,6 +217,12 @@ tempCodeRunnerFile.py
 # Marimo
 marimo/_static/
 marimo/_lsp/
+
+# Additional TicketSense security exclusions
+.env.*
+!.env.example
+secrets.json
+credentials.json
 __marimo__/
 
 # Streamlit
